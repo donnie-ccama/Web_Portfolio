@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start Supabase",
+			"type": "shell",
+			"command": "supabase start",
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
